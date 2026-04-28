@@ -1,0 +1,24 @@
+***Chai aur Code ***
+  - The two major components - 
+    1. A programming language - java , JS , php , c++
+    2. A database - Mongo , Mysql , Postgrees , sqlite
+
+   frontend <---> API <---> backend <---> Database
+
+  - Javascript based backend 
+    - A js runtime: node.js 
+    - src: 
+    - env:
+    - ReadMe:
+
+  - Directory Structure
+    - DB 
+    - Models
+    - Controllers
+    - Routes 
+    - Middleware 
+    - Utils
+    - More (depends) 
+
+***How to deploy backend code in production.***
+  - 
